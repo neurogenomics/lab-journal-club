@@ -1,6 +1,6 @@
 ---
-name: paper
-about: Describe this issue template's purpose here.
+name: Paper Entry
+about: Select this to add details about your paper
 title: "<Paper Title>"
 labels: ''
 assignees: ''
